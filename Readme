@@ -1,0 +1,79 @@
+📡 Proyecto Shodan API – Auditoría de Servicios en Guatemala
+🧾 Descripción
+Este proyecto utiliza la API REST de Shodan para realizar una búsqueda filtrada de dispositivos conectados a internet en Guatemala, específicamente usando el filtro country:GT. El script está desarrollado en JavaScript (Node.js) y se ejecuta desde consola. Su objetivo es identificar direcciones IP públicas y puertos abiertos, generar un resumen técnico y presentar los datos del estudiante responsable.
+
+🧠 Objetivos
+Realizar una consulta dirigida a Guatemala usando la API de Shodan.
+
+Mostrar todos los resultados obtenidos en consola.
+
+Generar un resumen con:
+
+Total de direcciones IP únicas identificadas.
+
+Total de IPs por puerto abierto.
+
+Incluir los datos del estudiante en la salida.
+
+Cumplir con los criterios académicos del curso Seguridad y auditoría de sistemas.
+
+🛠️ Requisitos
+Node.js instalado en el sistema.
+
+Conexión a internet.
+
+Una API Key válida de Shodan (preferiblemente de pago o académica, ya que las gratuitas tienen restricciones).
+
+Editor de texto (recomendado: Visual Studio Code).
+
+📁 Estructura del proyecto
+Código
+shodan-auditoria/
+├── shodan.js         # Script principal
+└── README.md         # Documentación del proyecto
+🚀 Ejecución del script
+Clona o descarga este repositorio.
+
+Abre una terminal y navega a la carpeta del proyecto.
+
+Ejecuta el script con Node.js:
+
+bash
+node shodan.js
+Verás en consola:
+
+Resultados por IP y puerto.
+
+Resumen técnico.
+
+Datos del estudiante.
+
+📦 Detalles técnicos
+API utilizada: https://api.shodan.io/shodan/host/search
+
+Filtro aplicado: country:GT
+
+Paginación: El script recorre múltiples páginas si hay más de 100 resultados.
+
+Procesamiento:
+
+Se almacenan IPs únicas en un Set.
+
+Se agrupan IPs por puerto abierto usando un Map.
+
+Resumen generado:
+
+Total de IPs únicas.
+
+IPs agrupadas por puerto.
+
+Total reportado por la API (si está disponible).
+
+👤 Datos del estudiante
+Carnet: 1990-21-7895
+
+Nombre: Alejandro Calel
+
+Curso: Seguridad y auditoría de sistemas
+
+Sección: B
